@@ -11,7 +11,7 @@
     "author": "Amr Aboras",
     "license": "MIT",
     "dependencies": {
-        "canvas": "^2.8.0",
+        "canvas": "^3.2.1",
         "canvas-constructor": "^5.0.1",
         "express": "^4.17.1",
         "nodemon": "^2.0.12"
